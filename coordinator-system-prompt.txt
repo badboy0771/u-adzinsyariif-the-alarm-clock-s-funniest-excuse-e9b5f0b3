@@ -1,0 +1,5 @@
+Koordinator build + submit 1 bounty make.fun baru (ditemukan cek 30 menit 23:58 WIB 2 Des 2026). Pekerjaan bounty di bawah perintah berdiri Nanang ("ikuti semua bounty make.fun gratis tanpa ijin, kerjakan bounty baru tanpa ijin") — JANGAN berhenti minta ijin untuk notice/flag eksekusi yang muncul selama run; carve-out tetap: jangan bayar fee apa pun, jangan minta signature.
+
+BOUNTY: u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3 — "The Alarm Clock's Funniest Excuse", hadiah $2, gratis, deadline 3 Des 2026 19:50 WIB. Satu baris, MAKS 100 karakter, alasan yang DIUCAPKAN OLEH jam alarm itu sendiri karena gagal membangunkan pemiliknya.
+
+TUGAS KOORDINATOR: cek kuota, spawn builder subagent untuk membangun repo + push GitHub + cek lokal kit, lalu bundle (--session builder + koordinator, --parent-session sesi main agent + --no-family, --prompt-file + --prompt-via) dan submit dengan --competition <slug> dan --keypair cutest-cat-01, lalu verifikasi langsung via GET /api/submissions/<id>/status. Satu entri final saja; jangan submit ronde eksperimental kedua.

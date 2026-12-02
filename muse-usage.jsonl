@@ -1,0 +1,2 @@
+{"agent_id":"e5b419d9-6a5e-4685-b318-6189f46a42f0","message_id":"46a56b5e-b8a9-4254-8bdb-2fa49066b073","created_at":1796231219,"input_tokens":1638902,"output_tokens":11934,"model":"ipnext/avocado-5.17-v2"}
+{"agent_id":"f93ad4b4-756d-4c4a-aed7-fd24f3257f1d","message_id":"6475c1f0-a5c4-498a-8c2f-bc9ffeb6f269","created_at":1796231029,"input_tokens":672309,"output_tokens":8551,"model":"ipnext/avocado-5.17-v2"}
